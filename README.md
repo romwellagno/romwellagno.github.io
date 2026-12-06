@@ -38,10 +38,6 @@ A public archive of academic and personal builds, each documented as a story: th
 
 HTML, CSS, and GitHub Pages. No build step, no frameworks.
 
-## Privacy Note
-
-No personal documents (CV files, certificates, phone numbers, or addresses) are stored in this repository. The full CV is available on request by email.
-
 ## Author
 
 **Romwell Agno**
